@@ -1,16 +1,67 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**leandro-k0mega/leandro-k0mega** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <!-- Banner de topo estilizado -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A103C,50:3B1E54,100:0D1117&height=180&section=header&text=Leandro%20%7C%20K0mega&fontSize=42&fontColor=F5D061&fontAlignY=38&desc=C%C3%B3digo%2C%20Algoritmos%20%26%20Mundos%20Interativos&descAlignY=62&descSize=16&descColor=C9D1D9" width="100%" />
 
-Here are some ideas to get you started:
+  <p>
+    <strong>Estudante de Ciência da Computação • Universidade Presbiteriana Mackenzie</strong><br>
+    <em>Construindo lógica de baixo nível, sistemas de dados e jogos 2D entre linhas de código e narrativas de fantasia.</em>
+  </p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  <br>
+
+  <!-- Linguagens & Engines -->
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <br>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle" />
+  <img src="https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godot-engine&logoColor=white" alt="Godot" />
+  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" />
+
+</div>
+
+---
+
+### 🕯️ Sobre Mim
+
+* 🎓 Graduando em **Ciência da Computação** na **Universidade Presbiteriana Mackenzie**, com formação técnica em **Informática para Internet**.
+* ⚙️ Apaixonado por entender como as coisas funcionam por baixo dos panos — desde **estruturas de dados, recursão e compressão de arquivos em C** até **bancos de dados relacionais** e **orientação a objetos em Java**.
+* 🎮 Desenvolvendo jogos 2D em **Godot (GDScript)** com estética pixel-art, mecânicas de plataforma e sistemas de progressão.
+* ✒️ Nas horas vagas, escrevo séries de fantasia elemental, crio universos próprios e treino coreografias e corrida em trilha.
+
+---
+
+### ⚔️ Projetos em Destaque
+
+#### 🎮 [Slingshot Rivals](https://github.com/leandro-k0mega/Slingshot-Rivals)
+> Jogo 2D de plataforma vertical baseado em turnos com sistema de power-ups e cenários em pixel art.
+* **Stack:** `GDScript` • `Godot Engine`
+
+#### ❌⭕ [Jogo da Velha](https://github.com/leandro-k0mega/Jogo_da_Velha)
+> Implementação completa para terminal com controle de turnos, validação de coordenadas e detecção dinâmica de vitória e empate.
+* **Stack:** `Java` • `Matrizes` • `Modularização`
+
+#### 🧮 [Calculadora](https://github.com/leandro-k0mega/Calculadora)
+> Aplicação interativa via console com operações matemáticas modularizadas e tratamento contínuo de entradas inválidas.
+* **Stack:** `Java`
+
+#### 🃏 [Jogo da Memória](https://github.com/leandro-k0mega/jogodamemoria)
+> Jogo interativo para navegador focado em lógica de estado, manipulação de DOM e eventos.
+* **Stack:** `JavaScript` • `HTML/CSS`
+
+---
+
+### 📊 Estatísticas no GitHub
+
+<div align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=leandro-k0mega&show_icons=true&theme=radical&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=F5D061&icon_color=A855F7&text_color=C9D1D9&border_color=30363D" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leandro-k0mega&layout=compact&langs_count=6&theme=radical&bg_color=0D1117&title_color=F5D061&text_color=C9D1D9&border_color=30363D" />
+</div>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:3B1E54,100:1A103C&height=100&section=footer" width="100%" />
+</div>
