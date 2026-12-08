@@ -5,7 +5,7 @@
 
   <p>
     <strong>Estudante de Ciência da Computação • Universidade Presbiteriana Mackenzie</strong><br>
-    <em>Construindo lógica de baixo nível, sistemas de dados e jogos 2D entre linhas de código e narrativas de fantasia.</em>
+    <em>Construindo lógica de baixo nível até chegar no alto nível, sistemas de dados e jogos 2D entre linhas de código.</em>
   </p>
 
   <br>
@@ -34,7 +34,6 @@
 * 🎓 Graduando em **Ciência da Computação** na **Universidade Presbiteriana Mackenzie**, com formação técnica em **Informática para Internet**.
 * ⚙️ Apaixonado por entender como as coisas funcionam por baixo dos panos — desde **estruturas de dados, recursão e compressão de arquivos em C** até **bancos de dados relacionais** e **orientação a objetos em Java**.
 * 🎮 Desenvolvendo jogos 2D em **Godot (GDScript)** com estética pixel-art, mecânicas de plataforma e sistemas de progressão.
-* ✒️ Nas horas vagas, escrevo séries de fantasia elemental, crio universos próprios e treino coreografias e corrida em trilha.
 
 ---
 
