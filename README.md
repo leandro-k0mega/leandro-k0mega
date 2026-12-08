@@ -1,7 +1,7 @@
 <div align="center">
 
-  <!-- Banner de topo estilizado -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A103C,50:3B1E54,100:0D1117&height=180&section=header&text=Leandro%20%7C%20K0mega&fontSize=42&fontColor=F5D061&fontAlignY=38&desc=C%C3%B3digo%2C%20Algoritmos%20%26%20Mundos%20Interativos&descAlignY=62&descSize=16&descColor=C9D1D9" width="100%" />
+  <!-- Banner de topo corrigido (sem caracteres especiais na URL) -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A103C,50:3B1E54,100:0D1117&height=180&section=header&text=Leandro%20-%20K0mega&fontSize=42&fontColor=F5D061&fontAlignY=38&desc=Codigo,%20Algoritmos%20e%20Mundos%20Interativos&descAlignY=62&descSize=16&descColor=C9D1D9" width="100%" />
 
   <p>
     <strong>Estudante de Ciência da Computação • Universidade Presbiteriana Mackenzie</strong><br>
@@ -55,11 +55,12 @@
 
 ---
 
-### 📊 Estatísticas no GitHub
+### 📊 Atividade no GitHub
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=leandro-k0mega&show_icons=true&theme=radical&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=F5D061&icon_color=A855F7&text_color=C9D1D9&border_color=30363D" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leandro-k0mega&layout=compact&langs_count=6&theme=radical&bg_color=0D1117&title_color=F5D061&text_color=C9D1D9&border_color=30363D" />
+  <img src="https://img.shields.io/github/followers/leandro-k0mega?label=Seguidores&style=for-the-badge&color=3B1E54&labelColor=0D1117&logo=github" alt="Seguidores" />
+  <img src="https://img.shields.io/github/stars/leandro-k0mega?label=Estrelas&style=for-the-badge&color=F5D061&labelColor=0D1117&logo=github" alt="Estrelas" />
+  <img src="https://komarev.com/ghpvc/?username=leandro-k0mega&label=Visitas+ao+Perfil&color=A855F7&style=for-the-badge" alt="Visitas" />
 </div>
 
 <div align="center">
