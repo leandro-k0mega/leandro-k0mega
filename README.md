@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- Banner de topo corrigido (sem caracteres especiais na URL) -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A103C,50:3B1E54,100:0D1117&height=180&section=header&text=Leandro%20-%20K0mega&fontSize=42&fontColor=F5D061&fontAlignY=38&desc=Codigo,%20Algoritmos%20e%20Mundos%20Interativos&descAlignY=62&descSize=16&descColor=C9D1D9" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A103C,50:3B1E54,100:0D1117&height=180&section=header&text=Leandro%20-%20K0mega&fontSize=42&fontColor=F5D061&fontAlignY=38&desc=Codigo%20e%20Algoritmos&descAlignY=62&descSize=16&descColor=C9D1D9" width="100%" />
 
   <p>
     <strong>Estudante de Ciência da Computação • Universidade Presbiteriana Mackenzie</strong><br>
