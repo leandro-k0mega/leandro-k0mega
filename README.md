@@ -43,17 +43,17 @@
 * **Competências aplicadas:** Máquina de estados, física 2D, gerenciamento de turnos e level design.
 * **Stack:** `Godot Engine` • `GDScript` • `Git`
 
-#### ❌⭕ [Motor de Jogo da Velha em Terminal](https://github.com/leandro-k0mega/Jogo_da_Velha)
+#### ❌⭕ [Motor de Jogo da Velha em Terminal](https://github.com/leandro-k0mega/tic-tac-toe-cli-java)
 > **Problema & Solução:** Desenvolvimento de um sistema de partidas para dois jogadores com validação preventiva contra entradas inválidas/sobrescrita de casas e detecção dinâmica de vitória ou empate a cada rodada.
 * **Competências aplicadas:** Manipulação de matrizes bidimensionais, modularização com métodos estáticos e controle de fluxo.
 * **Stack:** `Java` • `Algoritmos` • `Estruturas de Dados`
 
-#### 🃏 [Jogo da Memória Interativo Web](https://github.com/leandro-k0mega/jogodamemoria)
+#### 🃏 [Jogo da Memória Interativo Web](https://github.com/leandro-k0mega/memory-game-js)
 > **Problema & Solução:** Aplicação front-end responsiva para exercício de memória visual, gerenciando estados de cartas, comparação de pares e bloqueio de cliques simultâneos durante animações.
 * **Competências aplicadas:** Manipulação de DOM, lógica de estado em tempo real e estilização de interface.
 * **Stack:** `JavaScript` • `HTML5` • `CSS3`
 
-#### 🧮 [Calculadora CLI Modularizada](https://github.com/leandro-k0mega/Calculadora)
+#### 🧮 [Calculadora CLI Modularizada](https://github.com/leandro-k0mega/calculadora-modular-java)
 > **Problema & Solução:** Ferramenta de linha de comando para operações aritméticas contínuas com isolamento de funções matemáticas e tratamento de exceções (como divisão por zero).
 * **Competências aplicadas:** Separação de responsabilidades em métodos, estruturas de seleção e validação de entrada.
 * **Stack:** `Java`
