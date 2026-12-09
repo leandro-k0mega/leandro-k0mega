@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- Banner de topo -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A103C,50:3B1E54,100:0D1117&height=180&section=header&text=Leandro%20-%20K0mega&fontSize=42&fontColor=F5D061&fontAlignY=38&desc=Desenvolvimento%20de%20Software%2C%20Sistemas%20e%20Produtos%20Interativos&descAlignY=62&descSize=16&descColor=C9D1D9" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A103C,50:3B1E54,100:0D1117&height=180&section=header&text=Leandro%20Cunha%20(K0mega)&fontSize=42&fontColor=F5D061&fontAlignY=38&desc=Desenvolvimento%20de%20Software%2C%20Sistemas%20e%20Produtos%20Interativos&descAlignY=62&descSize=16&descColor=C9D1D9" width="100%" />
 
   <p>
     <strong>Ciência da Computação • Universidade Presbiteriana Mackenzie</strong><br>
