@@ -1,72 +1,38 @@
-<div align="center">
+# Leandro Cunha 👋
 
-  <!-- Banner de topo -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A103C,50:3B1E54,100:0D1117&height=180&section=header&text=Leandro%20Cunha%20(K0mega)&fontSize=42&fontColor=F5D061&fontAlignY=38&desc=Desenvolvimento%20de%20Software%2C%20Sistemas%20e%20Produtos%20Interativos&descAlignY=62&descSize=16&descColor=C9D1D9" width="100%" />
+**Estudante de Ciência da Computação (Mackenzie) • Desenvolvedor de Software & Sistemas Interativos**
 
-  <p>
-    <strong>Ciência da Computação • Universidade Presbiteriana Mackenzie</strong><br>
-    <em>Transformando ideias em software funcional, sistemas lógicos e experiências interativas.</em>
-  </p>
+> *"Transformando lógica, estruturas de dados e criatividade em aplicações funcionais e experiências interativas."*
 
-  <br>
-
-  <!-- Stack Principal (Enxuta e direcionada a Desenvolvimento & Produto) -->
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <br>
-  <img src="https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=databricks&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godot-engine&logoColor=white" alt="Godot" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
-
-</div>
+Graduando em Ciência da Computação pela **Universidade Presbiteriana Mackenzie** e **Técnico em Informática para Internet**. Minha base une engenharia de software, algoritmos e design de sistemas — construindo desde motores de regras em linha de comando até jogos 2D e aplicações web.
 
 ---
 
-### 💡 Perfil & Foco de Atuação
+### 🛠️ Arsenal Técnico
 
-* **Desenvolvimento Orientado a Produto:** Graduando em **Ciência da Computação** na **Universidade Presbiteriana Mackenzie** com formação técnica em **Informática para Internet**, focado na criação de aplicações completas — da concepção da regra de negócio à interface final.
-* **Engenharia & Lógica:** Experiência prática na construção de algoritmos, **estruturas de dados**, manipulação de matrizes, modularização de código, modelagem de **bancos de dados relacionais (SQL)** e **Programação Orientada a Objetos (POO)**.
-* **Criatividade Aplicada ao Código:** Desenvolvimento de sistemas interativos e jogos 2D na **Godot Engine**, unindo arquitetura de software, design de mecânicas e experiência do usuário (UX).
+* **Linguagens & Core:**
+  ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+  ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+  ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+  ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+  ![GDScript](https://img.shields.io/badge/GDScript-478CBF?style=flat-square&logo=godotengine&logoColor=white)
 
----
+* **Web & Bancos de Dados:**
+  ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+  ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+  ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+  ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
 
-### 🚀 Projetos em Destaque (Problema • Solução • Stack)
-
-#### 🎮 [Slingshot Rivals — Jogo de Plataforma 2D em Turnos](https://github.com/leandro-k0mega/Slingshot-Rivals)
-> **Problema & Solução:** Criação de um jogo competitivo local para dois jogadores com mecânicas de física, sistema de 3 vidas, plataformas dinâmicas e power-ups estratégicos (inversão de controles, salto duplo e previsão de trajetória).
-* **Competências aplicadas:** Máquina de estados, física 2D, gerenciamento de turnos e level design.
-* **Stack:** `Godot Engine` • `GDScript` • `Git`
-
-#### ❌⭕ [Motor de Jogo da Velha em Terminal](https://github.com/leandro-k0mega/tic-tac-toe-cli-java)
-> **Problema & Solução:** Desenvolvimento de um sistema de partidas para dois jogadores com validação preventiva contra entradas inválidas/sobrescrita de casas e detecção dinâmica de vitória ou empate a cada rodada.
-* **Competências aplicadas:** Manipulação de matrizes bidimensionais, modularização com métodos estáticos e controle de fluxo.
-* **Stack:** `Java` • `Algoritmos` • `Estruturas de Dados`
-
-#### 🃏 [Jogo da Memória Interativo Web](https://github.com/leandro-k0mega/memory-game-js)
-> **Problema & Solução:** Aplicação front-end responsiva para exercício de memória visual, gerenciando estados de cartas, comparação de pares e bloqueio de cliques simultâneos durante animações.
-* **Competências aplicadas:** Manipulação de DOM, lógica de estado em tempo real e estilização de interface.
-* **Stack:** `JavaScript` • `HTML5` • `CSS3`
-
-#### 🧮 [Calculadora CLI Modularizada](https://github.com/leandro-k0mega/calculadora-modular-java)
-> **Problema & Solução:** Ferramenta de linha de comando para operações aritméticas contínuas com isolamento de funções matemáticas e tratamento de exceções (como divisão por zero).
-* **Competências aplicadas:** Separação de responsabilidades em métodos, estruturas de seleção e validação de entrada.
-* **Stack:** `Java`
+* **Engines & Ferramentas:**
+  ![Godot](https://img.shields.io/badge/Godot%20Engine-478CBF?style=flat-square&logo=godotengine&logoColor=white)
+  ![VS Code](https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+  ![Android Studio](https://img.shields.io/badge/Android%20Studio-4DC991?style=flat-square&logo=androidstudio&logoColor=white)
+  ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
 ---
 
-### 📊 Atividade no GitHub
+### 🤝 Onde me encontrar
 
-<div align="center">
-  <img src="https://img.shields.io/github/followers/leandro-k0mega?label=Seguidores&style=for-the-badge&color=3B1E54&labelColor=0D1117&logo=github" alt="Seguidores" />
-  <img src="https://img.shields.io/github/stars/leandro-k0mega?label=Estrelas&style=for-the-badge&color=F5D061&labelColor=0D1117&logo=github" alt="Estrelas" />
-</div>
+Aberto a oportunidades de **estágio ou desenvolvimento júnior** em Engenharia de Software, Back-end ou Produto, além de colaborações em projetos de código.
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:3B1E54,100:1A103C&height=100&section=footer" width="100%" />
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leandro-da-cunha-lourenco/)
